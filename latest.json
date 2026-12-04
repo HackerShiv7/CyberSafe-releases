@@ -1,0 +1,7 @@
+{
+  "versionCode": 9,
+  "versionName": "0.9.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-0.9.0-beta-debug.apk",
+  "sha256": "d39ba0b4b4edfe7d0bc6b38284e3051e2c7ff48530487815fd8cfc67be21d34f",
+  "notes": "Adds in-app update checks. Dark bronze redesign from 0.8.0."
+}

@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-0.9.0-beta-debug.apk",
-  "sha256": "d39ba0b4b4edfe7d0bc6b38284e3051e2c7ff48530487815fd8cfc67be21d34f",
-  "notes": "Adds in-app update checks. Dark bronze redesign from 0.8.0."
+  "versionCode": 10,
+  "versionName": "1.0.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.0.0-beta-debug.apk",
+  "sha256": "12eff2585e4c9cdea8e73f2e77e0a53105ee645a335663bc686cd7919798fb16",
+  "notes": "Deep Scan now uses 1,687 Malpedia malware rules on the phone, plus an optional MalwareBazaar hash lookup with your own abuse.ch key."
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.9.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.9.0-beta-debug.apk",
-  "sha256": "0149c88ebe8bc64250b6b4266d315cf48b26f0f0c43882fbc860d9ccfbe33d72",
-  "notes": "Cyber Safe now speaks English, Hindi and Tamil. Pick your language on first launch, or change it any time in Settings > Language."
+  "versionCode": 20,
+  "versionName": "1.10.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.10.0-beta-debug.apk",
+  "sha256": "24a4c1bafcaa743ae97e531c01fced7f05a4975250051d205d3306f8f8e17598",
+  "notes": "New Hacker defense screen (Protection): finds fake bank, KYC and RTO apps, screen-sharing scam apps and hidden apps, checks for call-forwarding scams, and gives you a daily funny hacker tip. Turn tips off any time."
 }

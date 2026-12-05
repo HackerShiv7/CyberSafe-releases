@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.1.0-beta-debug.apk",
-  "sha256": "1dbcf83269edad32e5ae13f285c1bceaaeeb24e86bdb67773996d9a97a7150c5",
-  "notes": "Updates now download and install inside the app. This is the last update you need to install by hand."
+  "versionCode": 12,
+  "versionName": "1.2.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.2.0-beta-debug.apk",
+  "sha256": "e52fe2a3ff77df7e690c2f7a3303cec651f16325c154434bcaab2435a93e0fcf",
+  "notes": "Online malware lookup now works for everyone, with no key needed. Deep Scan checks unknown files against MalwareBazaar through the Cyber Safe lookup service."
 }

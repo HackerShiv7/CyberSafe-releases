@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.11.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.11.0-beta-debug.apk",
-  "sha256": "46ad8be3b585306e5205ce93882f425941a635863564d708e2531c4a2ff106f3",
-  "notes": "Hacker defense checks and daily safety tips, plus bigger Full Check and Reports buttons, a protection mode hint, and new guides for public Wi-Fi, sideloading, Developer options and unexpected links."
+  "versionCode": 22,
+  "versionName": "1.12.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.12.0-beta-debug.apk",
+  "sha256": "cd928af8bbea1de581dae6468ddc90f5daa01b68647d79b4878538c177cdf9f7",
+  "notes": "Automatic Full Check while you sleep and when you charge, screen time and sleep hours on Home, SMS protection on by default with every SMS checked, new Basic/Medium/High cards, step-by-step fixes in reports, switches to turn off features you don't need, and layouts that fit every screen size."
 }

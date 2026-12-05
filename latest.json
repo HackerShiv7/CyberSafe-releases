@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.4.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.4.0-beta-debug.apk",
-  "sha256": "ecb733711cf896d95ced046263b17d51f0a4f8d14da163e8dec148f4f42b5cd7",
-  "notes": "New animated screen transitions, and a simpler Signature database screen."
+  "versionCode": 15,
+  "versionName": "1.5.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.5.0-beta-debug.apk",
+  "sha256": "1b950ab0c24e8bb1e30c59541174e5d7160b66a5c7043d2eb2133bdeed5e39bf",
+  "notes": "Scans keep running in the background and save partial reports. New SMS and link protection: dangerous SMS are quarantined and risky links are checked before they open."
 }

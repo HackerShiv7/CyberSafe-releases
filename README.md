@@ -4,6 +4,6 @@ Installable APKs for Cyber Safe Mobile (beta). The app reads `latest.json` on st
 
 | Version | APK | SHA-256 |
 |---|---|---|
-| 1.2.0-beta | [CyberSafe-1.2.0-beta-debug.apk](CyberSafe-1.2.0-beta-debug.apk) | `e52fe2a3ff77df7e690c2f7a3303cec651f16325c154434bcaab2435a93e0fcf` |
+| 1.3.0-beta | [CyberSafe-1.3.0-beta-debug.apk](CyberSafe-1.3.0-beta-debug.apk) | `665d4541bd99e8ca0f3fa64968cbdf72d82684dd930da94a817bd13ceb050d20` |
 
 To publish a new version: build with the same signing key, add the APK here, and update `latest.json` (versionCode, versionName, apkUrl, sha256, notes).

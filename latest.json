@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.2.0-beta-debug.apk",
-  "sha256": "e52fe2a3ff77df7e690c2f7a3303cec651f16325c154434bcaab2435a93e0fcf",
-  "notes": "Online malware lookup now works for everyone, with no key needed. Deep Scan checks unknown files against MalwareBazaar through the Cyber Safe lookup service."
+  "versionCode": 13,
+  "versionName": "1.3.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.3.0-beta-debug.apk",
+  "sha256": "665d4541bd99e8ca0f3fa64968cbdf72d82684dd930da94a817bd13ceb050d20",
+  "notes": "Deep Scan now scans your whole storage with one tap. Allow All files access once, and every file is checked without picking folders."
 }

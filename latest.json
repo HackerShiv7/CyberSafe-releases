@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.8.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.8.0-beta-debug.apk",
-  "sha256": "b8bb19555eae81341fe03a756081afdff75b2806393a2f84d3da192bab1d0591",
-  "notes": "New Full Check: one tap runs every check and shows step-by-step fixes. Switch Basic, Medium or High mode from the top of Home. Redesigned statistics and reports, bronze launch logo, and smooth animations on every page."
+  "versionCode": 19,
+  "versionName": "1.9.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.9.0-beta-debug.apk",
+  "sha256": "0149c88ebe8bc64250b6b4266d315cf48b26f0f0c43882fbc860d9ccfbe33d72",
+  "notes": "Cyber Safe now speaks English, Hindi and Tamil. Pick your language on first launch, or change it any time in Settings > Language."
 }

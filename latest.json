@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.5.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.5.0-beta-debug.apk",
-  "sha256": "1b950ab0c24e8bb1e30c59541174e5d7160b66a5c7043d2eb2133bdeed5e39bf",
-  "notes": "Scans keep running in the background and save partial reports. New SMS and link protection: dangerous SMS are quarantined and risky links are checked before they open."
+  "versionCode": 16,
+  "versionName": "1.6.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.6.0-beta-debug.apk",
+  "sha256": "82fb81651d0b10501915fcb18b7b8ce9358d320d4e5afac901ba6d7f1e1f728a",
+  "notes": "New permission setup: right after installing or updating, Cyber Safe lists every permission it needs, explains each one, and asks for them one by one with Allow all. If Android blocks SMS access, it shows the exact steps to allow it."
 }

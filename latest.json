@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.7.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.7.0-beta-debug.apk",
-  "sha256": "a0cc1a59edac39c3707bcfda1fd19ccae97b34e50e370e64b24d5c23fd9fa0b3",
-  "notes": "Camera and microphone history now shows which app used them at each time (needs Usage access). High security mode turns on automatic scans, background scans and network monitoring while charging. Also: spam call warnings without changing your phone app, risky site alerts, network monitoring while charging, a guided unlock for blocked permissions, and a clearer Background Apps analyse button."
+  "versionCode": 18,
+  "versionName": "1.8.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.8.0-beta-debug.apk",
+  "sha256": "b8bb19555eae81341fe03a756081afdff75b2806393a2f84d3da192bab1d0591",
+  "notes": "New Full Check: one tap runs every check and shows step-by-step fixes. Switch Basic, Medium or High mode from the top of Home. Redesigned statistics and reports, bronze launch logo, and smooth animations on every page."
 }

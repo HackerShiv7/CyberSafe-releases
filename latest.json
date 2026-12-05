@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.12.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.12.0-beta-debug.apk",
-  "sha256": "cd928af8bbea1de581dae6468ddc90f5daa01b68647d79b4878538c177cdf9f7",
-  "notes": "Automatic Full Check while you sleep and when you charge, screen time and sleep hours on Home, SMS protection on by default with every SMS checked, new Basic/Medium/High cards, step-by-step fixes in reports, switches to turn off features you don't need, and layouts that fit every screen size."
+  "versionCode": 23,
+  "versionName": "1.12.1-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.12.1-beta-debug.apk",
+  "sha256": "4e5a7abfc9ae25febb7345bfe5bb2f36c1cb6a38590a9795cd93abb043598d75",
+  "notes": "Future updates install inside Cyber Safe without the Android install screen (Android 12 and later). Also fixes update downloads when the app is in Hindi or Tamil."
 }

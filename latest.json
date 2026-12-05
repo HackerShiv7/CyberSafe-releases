@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.9.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.9.0-beta-debug.apk",
-  "sha256": "0149c88ebe8bc64250b6b4266d315cf48b26f0f0c43882fbc860d9ccfbe33d72",
-  "notes": "Cyber Safe now speaks English, Hindi and Tamil. Pick your language on first launch, or change it any time in Settings > Language."
+  "versionCode": 21,
+  "versionName": "1.11.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.11.0-beta-debug.apk",
+  "sha256": "46ad8be3b585306e5205ce93882f425941a635863564d708e2531c4a2ff106f3",
+  "notes": "Hacker defense checks and daily safety tips, plus bigger Full Check and Reports buttons, a protection mode hint, and new guides for public Wi-Fi, sideloading, Developer options and unexpected links."
 }

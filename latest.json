@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.13.0-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.13.0-beta-debug.apk",
-  "sha256": "badb55e479b06e0dd65b62755143108a9c1088b910ebc949ae350ced4d83af6d",
-  "notes": "Clear red, amber and green colours. Shows which permissions popular apps really need and gives shortcuts to turn off the rest, including notifications. Report a problem checks your phone for signs of hacking. Labels on the bottom bar, root and tamper checks, and a junk cleaner for the whole storage."
+  "versionCode": 26,
+  "versionName": "1.14.1",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-upgrade-helper.apk",
+  "sha256": "62560c909fd98eb0b3c854697362052859967b30454ebd050f722f332adc04e0",
+  "notes": "This test copy of Cyber Safe has ended. Update now: it moves you to the new Cyber Safe with Google and phone sign-in."
 }

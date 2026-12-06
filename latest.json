@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.12.1-beta",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.12.1-beta-debug.apk",
-  "sha256": "4e5a7abfc9ae25febb7345bfe5bb2f36c1cb6a38590a9795cd93abb043598d75",
-  "notes": "Future updates install inside Cyber Safe without the Android install screen (Android 12 and later). Also fixes update downloads when the app is in Hindi or Tamil."
+  "versionCode": 24,
+  "versionName": "1.13.0-beta",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.13.0-beta-debug.apk",
+  "sha256": "badb55e479b06e0dd65b62755143108a9c1088b910ebc949ae350ced4d83af6d",
+  "notes": "Clear red, amber and green colours. Shows which permissions popular apps really need and gives shortcuts to turn off the rest, including notifications. Report a problem checks your phone for signs of hacking. Labels on the bottom bar, root and tamper checks, and a junk cleaner for the whole storage."
 }

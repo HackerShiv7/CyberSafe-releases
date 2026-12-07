@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "1.14.5",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.14.5.apk",
-  "sha256": "63385495bd68b059e45afa6ad2a0926868ad72d18579af4ee9fff26fded982aa",
+  "versionCode": 31,
+  "versionName": "1.14.6",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.14.6.apk",
+  "sha256": "c1d6e9771c902f8f37b300b6e315ba5c94630d4489566a381cd828d298db5d74",
   "minVersionCode": 26,
-  "notes": "All AI features now live in Kaala AI, and Kaala watches your phone's security checks and tells you when something needs fixing. Kaala's AI chat now runs on open-weight models and keeps answering. Kaala moves more like a real puppy."
+  "notes": "Deep scan now checks every file. Videos are no longer reported as suspicious APKs. Quarantine suspicious files from the scan report and block a suspicious app's internet. Firewall can use open-source scam and malware blocklists. Kaala answers voice commands out loud."
 }

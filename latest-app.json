@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.14.4",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.14.4.apk",
-  "sha256": "622260af41b3edd19b8586194d2f5a2e64ae513bb9dc0b31804ef60051ebc1bf",
+  "versionCode": 30,
+  "versionName": "1.14.5",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.14.5.apk",
+  "sha256": "63385495bd68b059e45afa6ad2a0926868ad72d18579af4ee9fff26fded982aa",
   "minVersionCode": 26,
-  "notes": "Meet Kaala, your AI security buddy: tap the black puppy at the bottom right for help. SOC, EDR, Firewall and Kaala AI now come first on Home, and Kaala listens and talks in English, Hindi and Tamil."
+  "notes": "All AI features now live in Kaala AI, and Kaala watches your phone's security checks and tells you when something needs fixing. Kaala's AI chat now runs on open-weight models and keeps answering. Kaala moves more like a real puppy."
 }

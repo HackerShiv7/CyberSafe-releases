@@ -2,7 +2,7 @@
 
 | Version | Package | APK | SHA-256 |
 |---|---|---|---|
-| 1.14.3 | com.cybersafe.mobile (official signing key) | [CyberSafe-1.14.3.apk](CyberSafe-1.14.3.apk) | `5aa25a782d5f121ff83728cec2fc573b27607497391485d68c53a26c8f1bce8e` |
+| 1.14.4 | com.cybersafe.mobile (official signing key) | [CyberSafe-1.14.4.apk](CyberSafe-1.14.4.apk) | `622260af41b3edd19b8586194d2f5a2e64ae513bb9dc0b31804ef60051ebc1bf` |
 
 The app reads `latest-app.json` for updates. `minVersionCode` makes the update required for older versions.
 

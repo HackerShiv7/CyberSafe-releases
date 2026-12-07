@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "1.14.2",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.14.2.apk",
-  "sha256": "de32edc05d8e2e00e8eeb0c57b32934a887efadb7f1bc658c815284f0d4a45b5",
+  "versionCode": 28,
+  "versionName": "1.14.3",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.14.3.apk",
+  "sha256": "5aa25a782d5f121ff83728cec2fc573b27607497391485d68c53a26c8f1bce8e",
   "minVersionCode": 26,
-  "notes": "New look for sign-in, stronger security checks with a security center and firewall, help from support (with an optional AI assistant), voice commands, and scan fixes."
+  "notes": "See what's new after every update, a How to use guide for every feature, and search on Home to find any feature or setting."
 }

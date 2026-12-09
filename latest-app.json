@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "1.14.8",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.14.8.apk",
-  "sha256": "ed76a8d35cdf97fa6ed3af25202adf8e61e24a52068066df3ea7252c7a7b2d8b",
+  "versionCode": 34,
+  "versionName": "1.14.9",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.14.9.apk",
+  "sha256": "84d2afa4b69b2d1f5757388c71f2a86b998658590a566779b9ecaa07800d37cc",
   "minVersionCode": 26,
-  "notes": "Kaala AI is now free and always on, with a new voice that reads results more naturally. Every detection has a one-tap Fix it shortcut, voice and chat commands go to the right screen, and there's a new Think you were hacked? guide. Install unknown apps shows green when it's off for all apps, and the sign-in screen has a fresh look."
+  "notes": "Kaala now has a clearer, higher-quality voice using your phone's Google text-to-speech, and speaks Tamil in a Tamil voice. Everything from 1.14.8 is included: free always-on Kaala AI, one-tap Fix it on detections, better voice and chat commands, the Think you were hacked? guide, the Install unknown apps fix, and a refreshed sign-in."
 }

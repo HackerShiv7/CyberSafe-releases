@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "1.15.1",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.15.1.apk",
-  "sha256": "09a224e3ba1fd7d89c43bb0a3276cc00794df465d80a48b26eda89f0c020e13f",
+  "versionCode": 37,
+  "versionName": "1.15.2",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.15.2.apk",
+  "sha256": "62f5bb6dd4a05a336d1f71f00d399f88a07d813301e32daac20b59f500692874",
   "minVersionCode": 26,
-  "notes": "Kaala is now your voice assistant, in its own voice in English and Tamil. Ask anything and Kaala answers out loud. Tell Kaala what to open and it finds it in the app. For world questions Kaala looks up live facts and gives you a Search on Google button."
+  "notes": "Cyber Safe never flags itself any more, in scans, alerts or incidents. Videos, songs and photos like .mp4 are never marked as a Suspicious APK. Old false alerts like these close by themselves."
 }

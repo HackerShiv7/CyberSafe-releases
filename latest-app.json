@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "1.15.0",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.15.0.apk",
-  "sha256": "b439fac4a67942d1b558d373f6a046bb6dea5f5e0b190cbfab6e4d392e69f260",
+  "versionCode": 36,
+  "versionName": "1.15.1",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.15.1.apk",
+  "sha256": "09a224e3ba1fd7d89c43bb0a3276cc00794df465d80a48b26eda89f0c020e13f",
   "minVersionCode": 26,
-  "notes": "Kaala has its own new voice in English and Tamil. Speak or type to Kaala in Tamil and it answers in Tamil, even when the app is in English. You can also ask Super Kaala a question out loud on the Kaala AI screen and hear the answer."
+  "notes": "Kaala is now your voice assistant, in its own voice in English and Tamil. Ask anything and Kaala answers out loud. Tell Kaala what to open and it finds it in the app. For world questions Kaala looks up live facts and gives you a Search on Google button."
 }

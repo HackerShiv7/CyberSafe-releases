@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.15.3",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.15.3.apk",
-  "sha256": "303448dd873ad0f7e54f2a2228556ba7886f5df3946f2281c8ca81b3cc8f2e97",
+  "versionCode": 39,
+  "versionName": "1.15.4",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.15.4.apk",
+  "sha256": "d8a125df7b1c68f4502ff4038928e3e0150774f9f37a95fb2d25ba58e11dd5ea",
   "minVersionCode": 26,
-  "notes": "Kaala answers faster, knows its name and replies in Tamil when you speak Tamil. New Help & Support with live chat to our team. Stronger call and SMS fraud protection with an on-device spam database and AI. Deep Scan reads all files again. Built by Hackers. Secured Against Hackers."
+  "notes": "Kaala now listens only for Tamil, English and Hindi, so Tamil questions get Tamil answers. Say \"speak only in Tamil\" and Kaala keeps to Tamil for the whole conversation. The About page is cleaned up."
 }

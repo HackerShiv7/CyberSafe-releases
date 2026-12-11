@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "1.15.2",
-  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.15.2.apk",
-  "sha256": "62f5bb6dd4a05a336d1f71f00d399f88a07d813301e32daac20b59f500692874",
+  "versionCode": 38,
+  "versionName": "1.15.3",
+  "apkUrl": "https://github.com/HackerShiv7/CyberSafe-releases/raw/main/CyberSafe-1.15.3.apk",
+  "sha256": "303448dd873ad0f7e54f2a2228556ba7886f5df3946f2281c8ca81b3cc8f2e97",
   "minVersionCode": 26,
-  "notes": "Cyber Safe never flags itself any more, in scans, alerts or incidents. Videos, songs and photos like .mp4 are never marked as a Suspicious APK. Old false alerts like these close by themselves."
+  "notes": "Kaala answers faster, knows its name and replies in Tamil when you speak Tamil. New Help & Support with live chat to our team. Stronger call and SMS fraud protection with an on-device spam database and AI. Deep Scan reads all files again. Built by Hackers. Secured Against Hackers."
 }
